@@ -1,0 +1,34 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-family: "Manrope", sans-serif;
+}
+
+.site-wrap {
+  width: 90%;
+  max-width: 1320px;
+  margin-inline: auto;
+}
+
+@media (min-width: 1024px) {
+  .site-wrap {
+    width: 82%;
+  }
+}
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
