@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="PT Global Scada Perkasa menyediakan solusi otomasi mesin industri berbasis PLC, panel listrik, kontraktor perpipaan, Building Management System (BMS), dan monitoring kontrol real-time."
+    />
+    <meta
+      name="keywords"
+      content="PT Global Scada Perkasa, jasa otomasi industri, jasa PLC Indonesia, integrator PLC, panel listrik industri, kontraktor perpipaan industri, BMS gedung, Building Management System, monitoring PLC real-time, SCADA, otomasi mesin industri"
+    />
+    <meta name="theme-color" content="#071b26" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:title" content="PT Global Scada Perkasa | Otomasi Industri & BMS" />
+    <meta
+      property="og:description"
+      content="Integrasi PLC, panel listrik, perpipaan industri, BMS, dan monitoring real-time untuk operasional yang lebih terkendali."
+    />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=85" />
+    <title>PT Global Scada Perkasa | Jasa Otomasi Industri, PLC & BMS</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: "#071b26",
+              deep: "#0b2632",
+              panel: "#103442",
+              lime: "#c5f36b",
+              mist: "#f3f6f1",
+            },
+            fontFamily: {
+              sans: ["Inter", "ui-sans-serif", "system-ui", "sans-serif"],
+            },
+            boxShadow: {
+              glow: "0 0 70px rgba(197, 243, 107, .14)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html { scroll-behavior: smooth; }
+      body { font-family: "DM Sans", sans-serif; }
+      h1, h2, h3, .display { font-family: "Manrope", sans-serif; }
+      .hero-grid {
+        background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+        background-size: 46px 46px;
+        mask-image: linear-gradient(to bottom, black, transparent 85%);
+      }
+      .hero-photo { background-position: center; background-size: cover; }
+      summary { list-style: none; }
+      summary::-webkit-details-marker { display: none; }
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "PT Global Scada Perkasa",
+        "description": "Penyedia solusi otomasi mesin industri berbasis PLC, panel listrik, perpipaan industri, Building Management System, dan monitoring kontrol real-time.",
+        "knowsAbout": [
+          "Otomasi mesin industri",
+          "Programmable Logic Controller (PLC)",
+          "Panel listrik",
+          "Perpipaan industri",
+          "Building Management System (BMS)",
+          "Monitoring kontrol real-time"
+        ],
+        "logo": "logo.jpeg"
+      }
+    </script>
+  </head>
+  <body class="bg-mist text-ink antialiased">
+    <header class="absolute inset-x-0 top-0 z-30">
+      <div class="mx-auto flex w-[90%] max-w-[1320px] items-center justify-between py-5 lg:w-[82%]">
+        <a href="#beranda" class="flex items-center gap-3" aria-label="PT Global Scada Perkasa, beranda">
+          <img src="logo.jpeg" alt="Logo Global Scada Perkasa" class="h-11 w-11 rounded-xl bg-white object-contain p-1" />
+          <span class="max-w-[155px] text-[11px] font-bold uppercase leading-tight tracking-[.13em] text-white sm:max-w-none sm:text-xs">
+            Global Scada<br class="sm:hidden" /> Perkasa
+          </span>
+        </a>
+        <nav class="hidden items-center gap-8 text-sm font-medium text-white/75 lg:flex" aria-label="Navigasi utama">
+          <a class="transition hover:text-lime" href="#layanan">Layanan</a>
+          <a class="transition hover:text-lime" href="#keunggulan">Keunggulan</a>
+          <a class="transition hover:text-lime" href="#proyek">Proyek</a>
+          <a class="transition hover:text-lime" href="#faq">FAQ</a>
+        </nav>
+        <a href="#kontak" class="hidden rounded-full bg-lime px-5 py-3 text-sm font-bold text-ink transition hover:bg-white lg:inline-flex">
+          Konsultasi proyek <span class="ml-2" aria-hidden="true">↗</span>
+        </a>
+        <details class="relative lg:hidden">
+          <summary class="flex h-11 w-11 cursor-pointer items-center justify-center rounded-full border border-white/20 text-white" aria-label="Buka navigasi">
+            <span aria-hidden="true">☰</span>
+          </summary>
+          <nav class="absolute right-0 top-full mt-3 w-[min(90vw,340px)] rounded-2xl border border-white/10 bg-deep p-4 text-sm text-white shadow-xl" aria-label="Navigasi mobile">
+            <a class="block rounded-lg px-3 py-3 hover:bg-white/5" href="#layanan">Layanan</a>
+            <a class="block rounded-lg px-3 py-3 hover:bg-white/5" href="#keunggulan">Keunggulan</a>
+            <a class="block rounded-lg px-3 py-3 hover:bg-white/5" href="#proyek">Proyek</a>
+            <a class="block rounded-lg px-3 py-3 hover:bg-white/5" href="#faq">FAQ</a>
+            <a class="mt-2 block rounded-lg bg-lime px-3 py-3 font-bold text-ink" href="#kontak">Konsultasi proyek ↗</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main>
+      <section id="beranda" class="relative isolate min-h-[720px] overflow-hidden bg-ink text-white lg:min-h-[790px]">
+        <div class="hero-grid absolute inset-0 opacity-70" aria-hidden="true"></div>
+        <div class="absolute -right-36 top-36 h-96 w-96 rounded-full bg-lime/10 blur-[110px]" aria-hidden="true"></div>
+        <div class="mx-auto grid min-h-[720px] w-[90%] max-w-[1320px] items-center gap-12 pb-16 pt-36 lg:min-h-[790px] lg:w-[82%] lg:grid-cols-[1.05fr_.95fr] lg:gap-16 lg:pb-10 lg:pt-28">
+          <div class="relative z-10">
+            <div class="mb-7 inline-flex items-center gap-2 rounded-full border border-lime/25 bg-lime/10 px-4 py-2 text-xs font-semibold tracking-wide text-lime">
+              <span class="h-2 w-2 rounded-full bg-lime"></span>
+              ENGINEERING · AUTOMATION · CONTROL
+            </div>
+            <h1 class="display max-w-3xl text-[2.8rem] font-semibold leading-[1.08] tracking-[-.045em] sm:text-6xl xl:text-[4.35rem]">
+              Otomasi industri yang <span class="text-lime">bekerja lebih cerdas.</span>
+            </h1>
+            <p class="mt-7 max-w-xl text-base leading-7 text-white/65 sm:text-lg sm:leading-8">
+              PT Global Scada Perkasa menghadirkan solusi terintegrasi mulai dari otomasi mesin berbasis PLC, panel listrik, perpipaan industri, hingga BMS dan monitoring kontrol real-time.
+            </p>
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+              <a href="#kontak" class="inline-flex items-center justify-center rounded-full bg-lime px-6 py-4 font-bold text-ink transition hover:bg-white">
+                Diskusikan kebutuhan Anda <span class="ml-3 text-lg" aria-hidden="true">↗</span>
+              </a>
+              <a href="#layanan" class="inline-flex items-center justify-center rounded-full border border-white/20 px-6 py-4 font-semibold text-white transition hover:border-lime/50 hover:text-lime">
+                Jelajahi layanan <span class="ml-3" aria-hidden="true">↓</span>
+              </a>
+            </div>
+            <div class="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 text-xs font-medium uppercase tracking-[.13em] text-white/50">
+              <span>PLC & SCADA</span><span>Panel Listrik</span><span>BMS</span><span>Industrial Piping</span>
+            </div>
+          </div>
+          <div class="relative z-10 mx-auto w-full max-w-xl lg:max-w-none">
+            <div class="absolute -inset-4 rounded-[2rem] border border-white/10" aria-hidden="true"></div>
+            <div
+              class="hero-photo relative min-h-[360px] overflow-hidden rounded-[1.65rem] border border-white/10 bg-panel shadow-glow sm:min-h-[460px]"
+              role="img"
+              aria-label="Teknisi bekerja pada sistem otomasi dan kontrol industri"
+              style="background-image: linear-gradient(180deg, rgba(7,27,38,.04) 20%, rgba(7,27,38,.84) 100%), url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=1200&q=85')"
+            >
+              <div class="absolute inset-0 bg-gradient-to-br from-lime/10 via-transparent to-ink/20"></div>
+              <div class="absolute left-5 top-5 flex items-center gap-2 rounded-full border border-white/15 bg-ink/65 px-3 py-2 text-xs font-medium backdrop-blur-md sm:left-7 sm:top-7">
+                <span class="relative flex h-2.5 w-2.5"><span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-lime opacity-50"></span><span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-lime"></span></span>
+                Sistem terintegrasi
+              </div>
+              <div class="absolute inset-x-5 bottom-5 rounded-2xl border border-white/10 bg-ink/75 p-5 backdrop-blur-md sm:inset-x-7 sm:bottom-7 sm:p-6">
+                <div class="flex items-end justify-between gap-4">
+                  <div>
+                    <p class="text-xs uppercase tracking-[.18em] text-lime">Engineering in control</p>
+                    <p class="mt-2 text-xl font-semibold sm:text-2xl">Dari lapangan ke dashboard.</p>
+                  </div>
+                  <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-lime text-xl text-ink" aria-hidden="true">↗</span>
+                </div>
+                <div class="mt-5 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-[10px] font-medium uppercase tracking-wider text-white/50 sm:text-xs">
+                  <span>Sensor</span><span>PLC / SCADA</span><span>Monitoring</span>
+                </div>
+              </div>
+            </div>
+            <div class="absolute -bottom-5 -right-4 hidden rounded-2xl border border-white/10 bg-deep px-5 py-4 shadow-xl sm:block">
+              <p class="text-xs text-white/50">Solusi untuk</p>
+              <p class="mt-1 font-semibold">Industri & gedung</p>
+            </div>
+          </div>
+        </div>
+        <a href="#layanan" class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 text-xs uppercase tracking-[.2em] text-white/45 transition hover:text-lime lg:block">Gulir untuk menjelajah ↓</a>
+      </section>
+
+      <section class="border-b border-ink/5 bg-white py-7">
+        <div class="mx-auto flex w-[90%] max-w-[1320px] flex-wrap items-center justify-center gap-x-10 gap-y-4 text-center lg:w-[82%] lg:justify-between">
+          <p class="w-full text-[10px] font-bold uppercase tracking-[.2em] text-ink/40 sm:w-auto">Kapabilitas lintas sektor</p>
+          <span class="text-sm font-semibold text-ink/55">Manufaktur</span>
+          <span class="text-sm font-semibold text-ink/55">Gedung & hospitality</span>
+          <span class="text-sm font-semibold text-ink/55">Infrastruktur</span>
+          <span class="text-sm font-semibold text-ink/55">Utilitas</span>
+        </div>
+      </section>
+
+      <section id="layanan" class="py-24 sm:py-32">
+        <div class="mx-auto w-[90%] max-w-[1320px] lg:w-[82%]">
+          <div class="grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:items-end">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[.2em] text-emerald-700">Layanan kami</p>
+              <h2 class="display mt-4 max-w-xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-5xl">
+                Satu mitra teknis, dari desain hingga integrasi.
+              </h2>
+            </div>
+            <p class="max-w-2xl text-base leading-7 text-ink/60 lg:justify-self-end">
+              Kami menggabungkan keahlian kontrol, elektrikal, mekanikal, dan perangkat lunak untuk menjawab kebutuhan otomasi mesin industri dan pengelolaan gedung.
+            </p>
+          </div>
+          <div class="mt-12 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+            <article class="group rounded-3xl border border-ink/8 bg-white p-7 transition hover:-translate-y-1 hover:border-emerald-700/25 hover:shadow-xl">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-2xl text-emerald-800" aria-hidden="true">⌘</span>
+              <h3 class="mt-7 text-xl font-bold">Otomasi mesin & PLC</h3>
+              <p class="mt-3 text-sm leading-6 text-ink/60">Perancangan dan integrasi kontrol PLC untuk otomasi proses dan mesin industri, termasuk pemrograman, commissioning, dan antarmuka operator.</p>
+              <a href="#kontak" class="mt-6 inline-flex text-sm font-bold text-emerald-800">Bahas otomasi <span class="ml-2 transition group-hover:translate-x-1">→</span></a>
+            </article>
+            <article class="group rounded-3xl border border-ink/8 bg-white p-7 transition hover:-translate-y-1 hover:border-emerald-700/25 hover:shadow-xl">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-2xl text-emerald-800" aria-hidden="true">▤</span>
+              <h3 class="mt-7 text-xl font-bold">Panel listrik industri</h3>
+              <p class="mt-3 text-sm leading-6 text-ink/60">Pembuatan dan integrasi panel kontrol maupun distribusi yang disesuaikan dengan kebutuhan sistem, perangkat, serta operasional di lapangan.</p>
+              <a href="#kontak" class="mt-6 inline-flex text-sm font-bold text-emerald-800">Bahas panel listrik <span class="ml-2 transition group-hover:translate-x-1">→</span></a>
+            </article>
+            <article class="group rounded-3xl border border-ink/8 bg-white p-7 transition hover:-translate-y-1 hover:border-emerald-700/25 hover:shadow-xl">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-2xl text-emerald-800" aria-hidden="true">⌁</span>
+              <h3 class="mt-7 text-xl font-bold">Kontraktor perpipaan</h3>
+              <p class="mt-3 text-sm leading-6 text-ink/60">Pekerjaan perpipaan dan instalasi pendukung untuk kebutuhan proses industri, dikoordinasikan dengan disiplin elektrikal dan kontrol.</p>
+              <a href="#kontak" class="mt-6 inline-flex text-sm font-bold text-emerald-800">Bahas perpipaan <span class="ml-2 transition group-hover:translate-x-1">→</span></a>
+            </article>
+            <article class="group rounded-3xl border border-ink/8 bg-white p-7 transition hover:-translate-y-1 hover:border-emerald-700/25 hover:shadow-xl">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-2xl text-emerald-800" aria-hidden="true">◫</span>
+              <h3 class="mt-7 text-xl font-bold">Building Management System</h3>
+              <p class="mt-3 text-sm leading-6 text-ink/60">Aplikasi BMS untuk membantu memantau dan mengelola sistem gedung dari satu platform, dengan tampilan yang menyesuaikan kebutuhan operasional.</p>
+              <a href="#kontak" class="mt-6 inline-flex text-sm font-bold text-emerald-800">Bahas solusi BMS <span class="ml-2 transition group-hover:translate-x-1">→</span></a>
+            </article>
+            <article class="group rounded-3xl border border-ink/8 bg-white p-7 transition hover:-translate-y-1 hover:border-emerald-700/25 hover:shadow-xl">
+              <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-emerald-50 text-2xl text-emerald-800" aria-hidden="true">⌁</span>
+              <h3 class="mt-7 text-xl font-bold">Monitoring PLC real-time</h3>
+              <p class="mt-3 text-sm leading-6 text-ink/60">Aplikasi monitoring untuk melihat status dan parameter PLC secara real-time, membantu tim operasional mengambil tindakan berbasis kondisi sistem.</p>
+              <a href="#kontak" class="mt-6 inline-flex text-sm font-bold text-emerald-800">Bahas monitoring <span class="ml-2 transition group-hover:translate-x-1">→</span></a>
+            </article>
+            <article class="flex flex-col justify-between rounded-3xl bg-ink p-7 text-white">
+              <div>
+                <span class="flex h-12 w-12 items-center justify-center rounded-2xl bg-lime text-2xl text-ink" aria-hidden="true">＋</span>
+                <h3 class="mt-7 text-xl font-bold">Perlu solusi terintegrasi?</h3>
+                <p class="mt-3 text-sm leading-6 text-white/60">Ceritakan kebutuhan, target, dan kondisi sistem Anda. Tim kami dapat membantu membahas lingkup teknis proyek.</p>
+              </div>
+              <a href="#kontak" class="mt-7 inline-flex w-fit items-center rounded-full bg-lime px-5 py-3 text-sm font-bold text-ink transition hover:bg-white">Mulai diskusi <span class="ml-3">↗</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="keunggulan" class="overflow-hidden bg-[#e7eee8] py-24 sm:py-28">
+        <div class="mx-auto grid w-[90%] max-w-[1320px] gap-14 lg:w-[82%] lg:grid-cols-2 lg:items-center">
+          <div class="relative min-h-[390px] overflow-hidden rounded-[2rem] bg-ink">
+            <img
+              src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?auto=format&fit=crop&w=1200&q=85"
+              alt="Teknisi melakukan pekerjaan di lingkungan industri"
+              class="absolute inset-0 h-full w-full object-cover opacity-65"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/15 to-transparent"></div>
+            <div class="absolute inset-x-6 bottom-6 rounded-2xl border border-white/15 bg-ink/75 p-6 text-white backdrop-blur">
+              <p class="text-xs font-semibold uppercase tracking-[.18em] text-lime">Pendekatan menyeluruh</p>
+              <p class="mt-2 max-w-md text-2xl font-semibold leading-snug">Solusi dirancang mengikuti kebutuhan sistem dan tim Anda.</p>
+            </div>
+            <div class="absolute right-6 top-6 flex h-16 w-16 items-center justify-center rounded-full border border-white/30 text-2xl text-white" aria-hidden="true">↗</div>
+          </div>
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-emerald-800">Mengapa Global Scada Perkasa</p>
+            <h2 class="display mt-4 text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-5xl">Teknologi yang nyambung dengan operasional nyata.</h2>
+            <p class="mt-6 text-base leading-7 text-ink/60">Sistem otomasi yang baik bukan hanya berjalan saat serah terima. Sistem harus mudah dipahami, terintegrasi, dan membantu tim mengelola aktivitas sehari-hari.</p>
+            <div class="mt-9 space-y-6">
+              <div class="flex gap-4">
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-lime font-bold">01</span>
+                <div><h3 class="font-bold">Lintas disiplin</h3><p class="mt-1 text-sm leading-6 text-ink/60">PLC, elektrikal, perpipaan, serta aplikasi monitoring direncanakan agar saling mendukung.</p></div>
+              </div>
+              <div class="flex gap-4">
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-lime font-bold">02</span>
+                <div><h3 class="font-bold">Berangkat dari kebutuhan lapangan</h3><p class="mt-1 text-sm leading-6 text-ink/60">Lingkup solusi dibahas berdasarkan proses, kondisi instalasi, dan kebutuhan pengguna.</p></div>
+              </div>
+              <div class="flex gap-4">
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-lime font-bold">03</span>
+                <div><h3 class="font-bold">Visibilitas sistem</h3><p class="mt-1 text-sm leading-6 text-ink/60">BMS dan monitoring PLC membantu menghadirkan informasi penting pada satu tampilan.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyek" class="bg-ink py-24 text-white sm:py-32">
+        <div class="mx-auto w-[90%] max-w-[1320px] lg:w-[82%]">
+          <div class="flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-[.2em] text-lime">Pilihan pekerjaan</p>
+              <h2 class="display mt-4 max-w-2xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-5xl">Pengalaman di lingkungan industri dan gedung.</h2>
+            </div>
+            <p class="max-w-sm text-sm leading-6 text-white/55">Contoh proyek berikut berdasarkan informasi yang diberikan perusahaan. Detail ruang lingkup dan dokumentasi dapat ditambahkan setelah dikonfirmasi.</p>
+          </div>
+          <div class="mt-12 grid gap-5 lg:grid-cols-3">
+            <article class="group relative min-h-[350px] overflow-hidden rounded-3xl border border-white/10 bg-panel">
+              <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=85" alt="Lingkungan fasilitas manufaktur industri" class="absolute inset-0 h-full w-full object-cover opacity-50 transition duration-700 group-hover:scale-105 group-hover:opacity-65" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/35 to-transparent"></div>
+              <div class="absolute left-6 top-6 rounded-full border border-white/20 bg-ink/50 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.16em] backdrop-blur">Manufaktur · Karawang</div>
+              <div class="absolute inset-x-6 bottom-6">
+                <p class="text-xs font-semibold uppercase tracking-[.17em] text-lime">Otomasi industri</p>
+                <h3 class="mt-2 text-2xl font-bold">Pabrik ABC</h3>
+                <p class="mt-2 text-sm leading-6 text-white/65">Pekerjaan untuk fasilitas pabrik di Karawang.</p>
+              </div>
+            </article>
+            <article class="group relative min-h-[350px] overflow-hidden rounded-3xl border border-white/10 bg-panel">
+              <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85" alt="Bangunan kantor pemerintahan modern" class="absolute inset-0 h-full w-full object-cover opacity-45 transition duration-700 group-hover:scale-105 group-hover:opacity-60" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/35 to-transparent"></div>
+              <div class="absolute left-6 top-6 rounded-full border border-white/20 bg-ink/50 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.16em] backdrop-blur">Infrastruktur · Purwakarta</div>
+              <div class="absolute inset-x-6 bottom-6">
+                <p class="text-xs font-semibold uppercase tracking-[.17em] text-lime">Sistem gedung</p>
+                <h3 class="mt-2 text-2xl font-bold">Kantor Bupati Purwakarta</h3>
+                <p class="mt-2 text-sm leading-6 text-white/65">Pekerjaan untuk lingkungan kantor pemerintahan.</p>
+              </div>
+            </article>
+            <article class="group relative min-h-[350px] overflow-hidden rounded-3xl border border-white/10 bg-panel">
+              <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Hotel dan fasilitas hospitality" class="absolute inset-0 h-full w-full object-cover opacity-45 transition duration-700 group-hover:scale-105 group-hover:opacity-60" loading="lazy" />
+              <div class="absolute inset-0 bg-gradient-to-t from-ink via-ink/30 to-transparent"></div>
+              <div class="absolute left-6 top-6 rounded-full border border-white/20 bg-ink/50 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.16em] backdrop-blur">Hospitality · Bali</div>
+              <div class="absolute inset-x-6 bottom-6">
+                <p class="text-xs font-semibold uppercase tracking-[.17em] text-lime">Building Management System</p>
+                <h3 class="mt-2 text-2xl font-bold">BMS Hotel Hilton Bali</h3>
+                <p class="mt-2 text-sm leading-6 text-white/65">Aplikasi BMS untuk kebutuhan pemantauan sistem hotel.</p>
+              </div>
+            </article>
+          </div>
+          <div class="mt-8 rounded-2xl border border-lime/20 bg-lime/5 px-5 py-4 text-xs leading-5 text-white/55">
+            Nama proyek dan lingkup di atas mengikuti contoh dari pemilik website. Pastikan izin penggunaan nama klien, ketepatan deskripsi pekerjaan, dan materi visual sudah diperoleh sebelum dipublikasikan.
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-lime py-16">
+        <div class="mx-auto flex w-[90%] max-w-[1320px] flex-col gap-6 lg:w-[82%] lg:flex-row lg:items-center lg:justify-between">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-ink/55">Punya tantangan teknis?</p>
+            <h2 class="display mt-3 max-w-3xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-4xl">Mari rancang sistem kontrol yang sesuai kebutuhan.</h2>
+          </div>
+          <a href="#kontak" class="inline-flex w-fit shrink-0 items-center rounded-full bg-ink px-6 py-4 font-bold text-white transition hover:bg-deep">Diskusikan proyek <span class="ml-3">↗</span></a>
+        </div>
+      </section>
+
+      <section id="faq" class="py-24 sm:py-28">
+        <div class="mx-auto grid w-[90%] max-w-[1320px] gap-12 lg:w-[82%] lg:grid-cols-[.8fr_1.2fr]">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-emerald-800">Pertanyaan umum</p>
+            <h2 class="display mt-4 text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-5xl">Hal yang sering ditanyakan.</h2>
+            <p class="mt-5 max-w-md text-sm leading-6 text-ink/60">Belum menemukan jawaban? Hubungi tim PT Global Scada Perkasa untuk membahas kebutuhan proyek Anda.</p>
+          </div>
+          <div class="divide-y divide-ink/10 border-y border-ink/10">
+            <details class="group py-5">
+              <summary class="flex cursor-pointer items-center justify-between gap-5 text-left font-bold">
+                Layanan apa saja yang ditangani PT Global Scada Perkasa?
+                <span class="text-xl text-emerald-800 transition group-open:rotate-45" aria-hidden="true">＋</span>
+              </summary>
+              <p class="max-w-2xl pt-4 text-sm leading-6 text-ink/60">Layanan mencakup otomasi mesin industri berbasis PLC, pembuatan panel listrik, kontraktor perpipaan, aplikasi Building Management System (BMS), serta monitoring dan kontrol PLC real-time.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="flex cursor-pointer items-center justify-between gap-5 text-left font-bold">
+                Apakah sistem monitoring dapat menampilkan data PLC secara real-time?
+                <span class="text-xl text-emerald-800 transition group-open:rotate-45" aria-hidden="true">＋</span>
+              </summary>
+              <p class="max-w-2xl pt-4 text-sm leading-6 text-ink/60">Solusi monitoring PLC real-time dapat dibahas berdasarkan tipe PLC, protokol komunikasi, parameter yang dibutuhkan, dan kondisi jaringan di lokasi proyek.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="flex cursor-pointer items-center justify-between gap-5 text-left font-bold">
+                Apakah bisa menangani proyek BMS untuk hotel atau gedung?
+                <span class="text-xl text-emerald-800 transition group-open:rotate-45" aria-hidden="true">＋</span>
+              </summary>
+              <p class="max-w-2xl pt-4 text-sm leading-6 text-ink/60">PT Global Scada Perkasa menyediakan aplikasi BMS dan menyebut pengalaman proyek BMS Hotel Hilton Bali. Lingkup integrasi dan kebutuhan gedung perlu dikonfirmasi saat konsultasi.</p>
+            </details>
+            <details class="group py-5">
+              <summary class="flex cursor-pointer items-center justify-between gap-5 text-left font-bold">
+                Bagaimana cara meminta penawaran proyek?
+                <span class="text-xl text-emerald-800 transition group-open:rotate-45" aria-hidden="true">＋</span>
+              </summary>
+              <p class="max-w-2xl pt-4 text-sm leading-6 text-ink/60">Siapkan ringkasan kebutuhan, lokasi proyek, sistem yang sudah tersedia, dan target waktu. Gunakan informasi kontak resmi perusahaan yang akan dicantumkan pada bagian kontak.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="kontak" class="bg-[#e7eee8] py-24 sm:py-28">
+        <div class="mx-auto w-[90%] max-w-[1320px] lg:w-[82%]">
+          <div class="grid gap-10 lg:grid-cols-[1fr_.8fr] lg:items-stretch">
+            <div class="rounded-[2rem] bg-ink p-7 text-white sm:p-10">
+              <p class="text-xs font-bold uppercase tracking-[.2em] text-lime">Kontak & konsultasi</p>
+              <h2 class="display mt-4 max-w-2xl text-3xl font-semibold leading-tight tracking-[-.04em] sm:text-5xl">Ceritakan kebutuhan proyek Anda.</h2>
+              <p class="mt-5 max-w-xl text-sm leading-6 text-white/60">Dari otomasi PLC dan panel listrik hingga aplikasi BMS serta monitoring real-time, mulai diskusi dengan tim kami.</p>
+              <div class="mt-9 rounded-2xl border border-white/10 bg-white/5 p-5">
+                <p class="text-sm font-bold">Informasi kantor dan kontak resmi</p>
+                <p class="mt-2 text-sm leading-6 text-white/60">Alamat, nomor telepon/WhatsApp, dan email resmi belum dapat diverifikasi dari sumber publik. Lengkapi bagian ini dengan data perusahaan yang benar sebelum website dipublikasikan.</p>
+              </div>
+              <div class="mt-6 flex flex-wrap gap-3 text-xs font-medium text-white/55">
+                <span class="rounded-full border border-white/10 px-4 py-2">Pabrik ABC · Karawang</span>
+                <span class="rounded-full border border-white/10 px-4 py-2">Purwakarta</span>
+                <span class="rounded-full border border-white/10 px-4 py-2">Bali</span>
+              </div>
+            </div>
+            <div class="flex flex-col justify-between rounded-[2rem] border border-ink/10 bg-white p-7 sm:p-10">
+              <div>
+                <p class="text-xs font-bold uppercase tracking-[.2em] text-emerald-800">Siapkan informasi awal</p>
+                <h3 class="mt-4 text-2xl font-bold">Agar diskusi lebih terarah</h3>
+                <ul class="mt-7 space-y-4 text-sm leading-6 text-ink/65">
+                  <li class="flex gap-3"><span class="font-bold text-emerald-800">01</span> Jenis sistem atau proses yang ingin diotomasi</li>
+                  <li class="flex gap-3"><span class="font-bold text-emerald-800">02</span> Lokasi dan kondisi instalasi saat ini</li>
+                  <li class="flex gap-3"><span class="font-bold text-emerald-800">03</span> Perangkat PLC, panel, atau BMS yang sudah tersedia</li>
+                  <li class="flex gap-3"><span class="font-bold text-emerald-800">04</span> Target waktu dan lingkup pekerjaan</li>
+                </ul>
+              </div>
+              <a href="#beranda" class="mt-10 inline-flex w-fit items-center rounded-full bg-lime px-5 py-3 text-sm font-bold text-ink transition hover:bg-ink hover:text-white">Kembali ke atas <span class="ml-3">↑</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-ink py-9 text-white">
+      <div class="mx-auto flex w-[90%] max-w-[1320px] flex-col gap-6 sm:flex-row sm:items-center sm:justify-between lg:w-[82%]">
+        <a href="#beranda" class="flex items-center gap-3">
+          <img src="logo.jpeg" alt="" class="h-10 w-10 rounded-lg bg-white object-contain p-1" />
+          <span class="text-xs font-bold uppercase leading-tight tracking-[.13em]">PT Global Scada Perkasa</span>
+        </a>
+        <p class="text-xs leading-5 text-white/45">Otomasi industri · PLC · Panel listrik · Perpipaan · BMS</p>
+        <p class="text-xs text-white/40">© 2026 PT Global Scada Perkasa</p>
+      </div>
+    </footer>
+  </body>
+</html>
